@@ -5,6 +5,8 @@
 
 A browser-based floor-plan editor for a co-working space, with an embeddable read-only viewer that highlights amenities. React 19, strict TypeScript and SVG, with no server.
 
+**Live demo:** [nawfaldev19.github.io/svg-floorplan-studio](https://nawfaldev19.github.io/svg-floorplan-studio/)
+
 ![The editor at 60% zoom: desk pods with their labels and amenity glyphs, the Clover pod selected, the inspector's group and Arrange controls, and the outline](docs/assets/editor-desktop-light.png)
 
 ## Engineering highlights
